@@ -28,7 +28,7 @@ function renderItems() {
         <div class="item">
             <h3>${item.title}</h3>
         </div>
-        `,
+        `
     )
     .join("");
 }
